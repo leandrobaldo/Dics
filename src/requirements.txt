@@ -1,0 +1,6 @@
+azure.core
+azure-ai-documentIntelligence
+streamlit
+azure-storage-blob
+azure-ai-vision-imageanalysis
+python-dotenv
